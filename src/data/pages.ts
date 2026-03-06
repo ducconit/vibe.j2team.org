@@ -7,4 +7,10 @@ export const pages = [
     description: 'Trang mẫu đầu tiên - bắt đầu từ đây!',
     author: 'J2TEAM',
   },
+  {
+    name: 'Lý Do Trễ Deadline',
+    path: '/deadline-excuse',
+    description: 'Công cụ tạo lý do trễ deadline ngẫu nhiên cho anh em dev.',
+    author: 'DNT',
+  },
 ]

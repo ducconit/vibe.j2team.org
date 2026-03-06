@@ -2,6 +2,7 @@ import { createRouter, createWebHistory } from 'vue-router'
 
 const HomePage = () => import('@/views/HomePage.vue')
 const HelloWorld = () => import('@/views/hello-world/index.vue')
+const DeadlineExcuse = () => import('@/views/deadline-excuse/index.vue')
 
 const DEFAULT_TITLE = 'vibe.j2team.org - J2TEAM Community Vibe Coding'
 const DEFAULT_DESCRIPTION =
@@ -27,6 +28,15 @@ const router = createRouter({
       meta: {
         title: 'Hello World - vibe.j2team.org',
         description: 'Trang mẫu đầu tiên của dự án vibe.j2team.org. Dùng trang này làm template để tạo trang của riêng bạn.',
+      },
+    },
+    {
+      path: '/deadline-excuse',
+      name: 'deadline-excuse',
+      component: DeadlineExcuse,
+      meta: {
+        title: 'Lý Do Trễ Deadline - vibe.j2team.org',
+        description: 'Công cụ tạo lý do trễ deadline ngẫu nhiên cho anh em dev.',
       },
     },
   ],
